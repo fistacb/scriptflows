@@ -18,5 +18,7 @@ jobs:
         run: |
           python install_skills.py --sync-repo
           git diff --exit-code -- .claude .agents .agent
+      - name: Install test dependencies
+        run: pip install pillow numpy
       - name: Scenery plan test (no Blender)
         run: python tests/test_scenery_plan.py
