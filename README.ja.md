@@ -6,6 +6,10 @@ Windows ＋ NVIDIA の GPU の PC 1台で動き、エージェントのスキル
 
 [English → README.md](README.md)
 
+[![scriptflows](docs/intro.jpg)](https://youtu.be/AzimGKIU_m0)
+
+紹介動画（約1分）。画像を押すと YouTube で開きます。台本は `scripts/海底のできること紹介.txt`。
+
 ## できること
 
 - **台本から動画**：台本の構造化に LLM を1回呼ぶだけで、あとは PC の中で動画まで作る。

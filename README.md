@@ -8,6 +8,10 @@ chosen by rules. It runs on one Windows PC with an NVIDIA GPU and is driven by a
 
 [日本語の説明はこちら → README.ja.md](README.ja.md)
 
+[![scriptflows](docs/intro.jpg)](https://youtu.be/AzimGKIU_m0)
+
+Intro video (about 1 minute, on YouTube). Its script: `scripts/海底のできること紹介.txt`.
+
 ## What it does
 
 - **Script → video**: one LLM call structures the script; everything after runs on your PC.
