@@ -1,0 +1,7 @@
+MochiToon v0.3.3
+出典：https://github.com/kanaworksai-hue/mochitoon （コミット fec8117、2026-10-23）
+著作権：東京AI映像合同会社（Tokyo AI Visuals LLC）
+ライセンス：GPL-3.0-or-later（LICENSE）。描いた画像・動画には及ばない（README）。
+KanaWorks_AI の名前・ロゴ・キャラ Kana は GPL の対象外なので使わない。
+使い方：コードは写さず、このフォルダを sys.path に入れて mochitoon.nodes / mochitoon.core を読むだけ（runs\comic_test\comic_test.py）。
+取得：2026-10-24、クラウドで git clone して mochitoon/ と LICENSE だけを置いた（docs の画像・agent・tests は除く）。

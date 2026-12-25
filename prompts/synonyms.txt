@@ -1,0 +1,15 @@
+# Map sentences the planner LLM writes to dictionary sentences (already encoded = fast).
+# One per line: new sentence => dictionary sentence. Matching ignores upper/lower case.
+A person stops. => A person stands still.
+A person stops walking. => A person stands still.
+A person stands. => A person stands still.
+A person waits. => A person stands still.
+A person nods. => A person nods their head up and down twice.
+A person nods yes. => A person nods their head up and down twice.
+A person bows politely. => A person bows.
+A person bows slightly. => A person bows.
+A person jumps forward and lands. => A person leaps high into the air and lands on both feet.
+A person runs. => A person runs forward.
+A person walks. => A person walks forward.
+A person waves with the left hand. => A person raises the left hand high above the head and waves it widely from side to side.
+A person spreads both arms out to the sides. => A person spreads both arms wide open.

@@ -1,0 +1,148 @@
+{
+ "title": "洞窟の入り口",
+ "character": {
+  "item_hand": "right",
+  "notes": "たいまつは右手。手を振る動作は左手で行う。",
+  "gesture_hand": "left",
+  "avoid": [
+   "raising the right arm above the head"
+  ],
+  "items": [
+   "torch"
+  ]
+ },
+ "scenes": [
+  {
+   "id": "s1",
+   "summary": "探検家がたいまつを持って洞窟の入り口に着き、手を振って挨拶し、軽くお辞儀をする",
+   "light": "keep",
+   "beats": [
+    {
+     "id": "s1b1",
+     "source": "探検家が、たいまつを持って洞窟の入り口まで歩いてくる。",
+     "intent": "探検家が洞窟の入り口に向かって普通の速さで歩いてくる。走らない。",
+     "must_read_as": [
+      "腰が前へ移動し、歩いている",
+      "走っていない、跳んでいない"
+     ],
+     "emotion": "curious",
+     "gaze": "forward",
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person walks forward.",
+       "sec": 5
+      }
+     ],
+     "checks": [
+      {
+       "kind": "travel"
+      },
+      {
+       "kind": "upright"
+      }
+     ]
+    },
+    {
+     "id": "s1b2",
+     "source": "立ち止まって、こちらに気づき、手を振る。",
+     "intent": "立ち止まってこちらに気づき、左手を高く上げて大きく左右に振る。右手のたいまつは上げない。",
+     "must_read_as": [
+      "前半は止まって立っている",
+      "後半で左手が頭の高さまで上がり、左右に振れている",
+      "右手は頭より上に上がっていない"
+     ],
+     "emotion": "happy",
+     "gaze": "camera",
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person stands still.",
+       "sec": 2,
+       "hold_root": true
+      },
+      {
+       "text": "A person raises the left hand high above the head and waves it widely from side to side.",
+       "sec": 5
+      }
+     ],
+     "checks": [
+      {
+       "kind": "still",
+       "on": 0
+      },
+      {
+       "kind": "hand_up_left",
+       "on": 1
+      },
+      {
+       "kind": "wave_left",
+       "on": 1
+      }
+     ]
+    },
+    {
+     "id": "s1b3",
+     "source": "「ようこそ、地下迷宮へ！」",
+     "intent": "その場で立ってカメラに向かい、歓迎の言葉を言う。大きく動かず、移動しない。",
+     "must_read_as": [
+      "ほとんど移動せず立っている",
+      "胴が前に倒れていない"
+     ],
+     "emotion": "excited",
+     "gaze": "camera",
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person stands still.",
+       "sec": 3
+      }
+     ],
+     "checks": [
+      {
+       "kind": "still"
+      },
+      {
+       "kind": "upright"
+      }
+     ]
+    },
+    {
+     "id": "s1b4",
+     "source": "軽くお辞儀をする。",
+     "intent": "歓迎のあいさつとして、軽く浅くお辞儀をする。深いお辞儀ではない。",
+     "must_read_as": [
+      "胴が前に少し倒れて戻る",
+      "倒れ方が浅い（深い最敬礼ではない）"
+     ],
+     "emotion": "calm",
+     "gaze": "down",
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person bows.",
+       "sec": 3
+      }
+     ],
+     "checks": [
+      {
+       "kind": "bow",
+       "max_deg": 35
+      },
+      {
+       "kind": "still"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

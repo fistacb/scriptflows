@@ -1,0 +1,36 @@
+{
+ "name": "潜水服の子",
+ "arm_fix": {
+  "R": {
+   "min_lateral": 9.0,
+   "prop": null,
+   "raised_open": 0.9,
+   "raised_swing": 4.0,
+   "raised_up": [
+    0.1,
+    0.7
+   ],
+   "raised_front": 0.9
+  },
+  "L": {
+   "min_lateral": 10.0,
+   "prop": null,
+   "raised_open": 0.9,
+   "raised_swing": 4.0,
+   "raised_up": [
+    0.1,
+    0.7
+   ],
+   "forearm_out": 0.2,
+   "raised_front": 0.9
+  },
+  "max_deg": 60
+ },
+ "toon": {
+  "no_outline": [
+   "splat_proxy"
+  ],
+  "outline_ratio": 0.004
+ },
+ "notes": "ガウススプラット版（master.ply）、部品ごとの固い付け方。splat_character は Mini_rig の子で、GN（splat_bind）が点ごとの骨（属性 bone_id）の動きをそのまま当てる（曲がらない）。骨の動きは splat_rigid の空のオブジェクトから読む。splat_proxy は影だけ。寸法は rig の単位"
+}

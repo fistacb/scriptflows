@@ -1,0 +1,487 @@
+{
+ "clips": [
+  {
+   "sentences": [
+    {
+     "text": "A person stands still.",
+     "sec": 4.0,
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye",
+     "move": "swim"
+    },
+    {
+     "text": "A person stands still.",
+     "sec": 2.0,
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person waves with the right hand.",
+     "sec": 4.0,
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person walks forward.",
+     "sec": 4.0,
+     "shot": "wide",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person nods their head up and down twice.",
+     "sec": 4.0,
+     "shot": "medium",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person spins around once in place.",
+     "sec": 3.0,
+     "shot": "wide",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person walks forward.",
+     "sec": 4.0,
+     "shot": "pan",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person stands still.",
+     "sec": 3.0,
+     "shot": "pan",
+     "angle": "front",
+     "height": "low"
+    },
+    {
+     "text": "A person stands still.",
+     "sec": 4.0,
+     "shot": "dolly_in",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person stands still.",
+     "sec": 4.0,
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person walks forward.",
+     "sec": 3.0,
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person stands still.",
+     "sec": 2.0,
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person nods their head up and down twice.",
+     "sec": 4.0,
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person spreads both arms wide open.",
+     "sec": 3.0,
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye"
+    },
+    {
+     "text": "A person stands still.",
+     "sec": 5.0,
+     "shot": "follow",
+     "angle": "back",
+     "height": "eye",
+     "move": "swim"
+    },
+    {
+     "text": "A person stands still.",
+     "sec": 3.0,
+     "shot": "follow",
+     "angle": "back",
+     "height": "eye"
+    }
+   ]
+  }
+ ],
+ "scenery": {
+  "light": "day",
+  "grade": "sea",
+  "air": "water",
+  "change": [
+   {
+    "sentence": 3,
+    "at": "start",
+    "sec": 0.0,
+    "light": "day",
+    "grade": "sea",
+    "air": "water"
+   },
+   {
+    "sentence": 6,
+    "at": "start",
+    "sec": 0.0,
+    "light": "day",
+    "grade": "sea",
+    "air": "water"
+   },
+   {
+    "sentence": 9,
+    "at": "start",
+    "sec": 0.0,
+    "light": "day",
+    "grade": "sea",
+    "air": "water"
+   },
+   {
+    "sentence": 9,
+    "at": "start",
+    "sec": 3.0,
+    "light": "night"
+   },
+   {
+    "sentence": 10,
+    "at": "start",
+    "sec": 0.0,
+    "light": "night",
+    "grade": "sea",
+    "air": "water"
+   },
+   {
+    "sentence": 14,
+    "at": "start",
+    "sec": 0.0,
+    "light": "day",
+    "grade": "sea",
+    "air": "water"
+   }
+  ]
+ },
+ "edit": [
+  {
+   "kind": "fade_in",
+   "sentence": 0,
+   "at": "start",
+   "sec": 1.0
+  },
+  {
+   "kind": "fade_out",
+   "sentence": 15,
+   "at": "end",
+   "sec": 1.0
+  }
+ ],
+ "effects": [
+  {
+   "kind": "bubbles",
+   "sentence": 0,
+   "at": "start"
+  },
+  {
+   "kind": "sparkle",
+   "sentence": 12,
+   "at": "start"
+  },
+  {
+   "kind": "bubbles",
+   "size": "large",
+   "sentence": 13,
+   "at": "start"
+  }
+ ],
+ "text": [
+  {
+   "kind": "title",
+   "text": "台本を書くと3D動画になるスキル",
+   "sentence": 0,
+   "at": "start",
+   "sec": 4.0,
+   "font": "mochiy",
+   "pos": "top"
+  },
+  {
+   "kind": "place",
+   "text": "台本：右手を振る",
+   "sentence": 2,
+   "at": "start",
+   "sec": 4.0,
+   "font": "zenmaru"
+  },
+  {
+   "kind": "caption",
+   "text": "左上のが台本です",
+   "sentence": 2,
+   "at": "start",
+   "sec": 4.0,
+   "font": "zenmaru"
+  },
+  {
+   "kind": "place",
+   "text": "台本：歩く",
+   "sentence": 3,
+   "at": "start",
+   "sec": 4.0,
+   "font": "zenmaru"
+  },
+  {
+   "kind": "caption",
+   "text": "書いてあるとおりに動きます",
+   "sentence": 3,
+   "at": "start",
+   "sec": 4.0,
+   "font": "zenmaru"
+  },
+  {
+   "kind": "place",
+   "text": "台本：うなずく",
+   "sentence": 4,
+   "at": "start",
+   "sec": 4.0,
+   "font": "zenmaru"
+  },
+  {
+   "kind": "place",
+   "text": "台本：その場でくるっと回る",
+   "sentence": 5,
+   "at": "start",
+   "sec": 3.0,
+   "font": "zenmaru"
+  },
+  {
+   "kind": "place",
+   "text": "台本：パンで、歩く",
+   "sentence": 6,
+   "at": "start",
+   "sec": 4.0,
+   "font": "zenmaru"
+  },
+  {
+   "kind": "caption",
+   "text": "カメラも台本で決まります",
+   "sentence": 6,
+   "at": "start",
+   "sec": 4.0,
+   "font": "zenmaru"
+  },
+  {
+   "kind": "place",
+   "text": "台本：あおりで、立ち止まる",
+   "sentence": 7,
+   "at": "start",
+   "sec": 3.0,
+   "font": "zenmaru"
+  },
+  {
+   "kind": "place",
+   "text": "台本：寄っていくカメラ",
+   "sentence": 8,
+   "at": "start",
+   "sec": 4.0,
+   "font": "zenmaru"
+  },
+  {
+   "kind": "caption",
+   "text": "近い近い",
+   "sentence": 8,
+   "at": "start",
+   "sec": 4.0,
+   "font": "zenmaru"
+  },
+  {
+   "kind": "place",
+   "text": "台本：3秒かけて夜になる",
+   "sentence": 9,
+   "at": "start",
+   "sec": 4.0,
+   "font": "zenmaru"
+  },
+  {
+   "kind": "caption",
+   "text": "もう夜",
+   "sentence": 9,
+   "at": "start",
+   "sec": 4.0,
+   "font": "zenmaru"
+  },
+  {
+   "kind": "place",
+   "text": "台本：正面に宝箱がある",
+   "sentence": 11,
+   "at": "start",
+   "sec": 2.0,
+   "font": "zenmaru"
+  },
+  {
+   "kind": "place",
+   "text": "台本：宝箱が開き、光の粒が舞う",
+   "sentence": 12,
+   "at": "start",
+   "sec": 4.0,
+   "font": "zenmaru"
+  },
+  {
+   "kind": "caption",
+   "text": "開いた！",
+   "sentence": 12,
+   "at": "start",
+   "sec": 4.0,
+   "font": "zenmaru"
+  },
+  {
+   "kind": "place",
+   "text": "台本：泡がたくさん上がる",
+   "sentence": 13,
+   "at": "start",
+   "sec": 3.0,
+   "font": "zenmaru"
+  },
+  {
+   "kind": "caption",
+   "text": "出しすぎ",
+   "sentence": 13,
+   "at": "start",
+   "sec": 3.0,
+   "font": "zenmaru"
+  },
+  {
+   "kind": "place",
+   "text": "台本：泳いで離れていく",
+   "sentence": 14,
+   "at": "start",
+   "sec": 5.0,
+   "font": "zenmaru"
+  },
+  {
+   "kind": "title",
+   "text": "scriptflows",
+   "sentence": 15,
+   "at": "start",
+   "sec": 3.0,
+   "font": "mochiy"
+  }
+ ],
+ "stage": {
+  "sets": [
+   {
+    "sentence": 0,
+    "set": "seabed"
+   },
+   {
+    "sentence": 3,
+    "set": "seabed"
+   },
+   {
+    "sentence": 6,
+    "set": "seabed"
+   },
+   {
+    "sentence": 9,
+    "set": "seabed"
+   },
+   {
+    "sentence": 10,
+    "set": "seabed"
+   },
+   {
+    "sentence": 14,
+    "set": "seabed"
+   }
+  ],
+  "props": [
+   {
+    "kind": "chest",
+    "where": "front",
+    "from_sentence": 10,
+    "to_sentence": 13,
+    "sentence": 11,
+    "at": "start",
+    "use_sentence": 12,
+    "use_at": "start"
+   }
+  ]
+ },
+ "sound": {
+  "bgm": [
+   {
+    "sentence": 0,
+    "at": "start",
+    "track": "shine",
+    "volume": "soft",
+    "sec": 1.5
+   },
+   {
+    "sentence": 3,
+    "at": "start",
+    "track": "shine",
+    "volume": "soft",
+    "sec": 1.5
+   },
+   {
+    "sentence": 6,
+    "at": "start",
+    "track": "shine",
+    "volume": "soft",
+    "sec": 1.5
+   },
+   {
+    "sentence": 9,
+    "at": "start",
+    "track": "shine",
+    "volume": "soft",
+    "sec": 1.5
+   },
+   {
+    "sentence": 10,
+    "at": "start",
+    "track": "shine",
+    "volume": "soft",
+    "sec": 1.5
+   },
+   {
+    "sentence": 14,
+    "at": "start",
+    "track": "shine",
+    "volume": "soft",
+    "sec": 1.5
+   }
+  ],
+  "se": [],
+  "auto": [],
+  "gen": {
+   "gen1": {
+    "text": "曲調=ローファイ、雰囲気=明るい・ゆったり、楽器=ピアノ・ギター、テンポ=85",
+    "曲調": [
+     "ローファイ"
+    ],
+    "雰囲気": [
+     "明るい",
+     "ゆったり"
+    ],
+    "楽器": [
+     "ピアノ",
+     "ギター"
+    ],
+    "テンポ": 85,
+    "シード": 0
+   }
+  }
+ },
+ "speech": [],
+ "new_sentences": [],
+ "problems": []
+}

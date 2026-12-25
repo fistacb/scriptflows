@@ -1,0 +1,16 @@
+# SPDX-FileCopyrightText: 2026 東京AI映像合同会社 (Tokyo AI Visuals LLC)
+# SPDX-License-Identifier: GPL-3.0-or-later
+schema_version = "1.0.0"
+
+id = "mochitoon"
+version = "0.3.3"
+name = "MochiToon"
+tagline = "Cute comic toon shading with halftone dots in one click"
+maintainer = "Tokyo AI Visuals LLC"
+type = "add-on"
+
+tags = ["Material", "Render", "Lighting"]
+
+blender_version_min = "4.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]

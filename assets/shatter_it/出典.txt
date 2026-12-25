@@ -1,0 +1,6 @@
+Shatter It（GYOMH さんによる、cgcool さんの Shatter アドオンの作り直し）
+入手元：https://github.com/gyomh/shatter-it （master ブランチ、2026-10-21 取得）
+ライセンス：GPLv3（同梱の LICENSE）
+使っているもの：assets/voronoi_cut2.blend の中のジオメトリーノード「VoronoiShatter」（と中の AddFragment）だけ。
+アドオンとしては Blender に入れていない。fx_rules.py の fx_shatter が読み込んで、地面の板を割るのに使う。
+このファイルが無いときは fx_rules.py の自前の割り方（_cut_own）に切り替わる。

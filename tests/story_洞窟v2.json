@@ -1,0 +1,32 @@
+{
+ "title": "洞窟の入り口v2（試験用、手書き）",
+ "character": {"item_hand": "right", "notes": "右手にたいまつ。頭が大きい"},
+ "scenes": [
+  {"id": "s1", "summary": "洞窟の入り口まで歩き、挨拶して中へ誘う", "light": "keep",
+   "beats": [
+    {"id": "s1b1", "source": "洞窟の入り口まで歩く", "intent": "探検家が洞窟の入り口にたどり着く。",
+     "must_read_as": ["前に向かって歩いている"], "emotion": "curious", "gaze": "forward",
+     "shot": "follow", "angle": "front", "height": "eye",
+     "sentences": [{"text": "A person walks forward.", "sec": 2.5}], "checks": [{"kind": "travel"}]},
+    {"id": "s1b2", "source": "立ち止まる", "intent": "入り口で立ち止まり、こちらに気づく。",
+     "must_read_as": ["立ち止まっている"], "emotion": "neutral", "gaze": "camera",
+     "shot": "follow", "angle": "front", "height": "eye",
+     "sentences": [{"text": "A person stands still.", "sec": 2.0}], "checks": [{"kind": "still"}]},
+    {"id": "s1b3", "source": "手を振る", "intent": "見ている人に気さくに挨拶する。",
+     "must_read_as": ["たいまつを持っていない左手を振っている", "たいまつの炎が顔にかかっていない"],
+     "emotion": "happy", "gaze": "camera", "shot": "medium", "angle": "front_left", "height": "eye",
+     "sentences": [{"text": "A person waves with the left hand.", "sec": 2.0}],
+     "checks": [{"kind": "hand_up_left"}]},
+    {"id": "s1b4", "source": "うなずく", "intent": "「ついてきて」と軽く同意を示す。お辞儀ではない。",
+     "must_read_as": ["頭だけが上下に動いている", "胴は立ったままで、お辞儀に見えない"],
+     "emotion": "calm", "gaze": "camera", "shot": "closeup", "angle": "front", "height": "eye",
+     "sentences": [{"text": "A person nods their head up and down twice.", "sec": 4.0}],
+     "checks": [{"kind": "nod"}, {"kind": "upright"}, {"kind": "tmr", "text": "A person nods.", "vs": ["A person bows."]}]},
+    {"id": "s1b5", "source": "軽くお辞儀", "intent": "礼儀正しく一礼して、洞窟へ案内する。",
+     "must_read_as": ["上半身を前に倒してお辞儀している"], "emotion": "calm", "gaze": "down",
+     "shot": "follow", "angle": "front", "height": "eye",
+     "sentences": [{"text": "A person bows.", "sec": 2.0}],
+     "checks": [{"kind": "bow"}, {"kind": "tmr", "text": "A person bows.", "vs": ["A person nods."]}]}
+   ]}
+ ]
+}

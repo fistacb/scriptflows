@@ -1,0 +1,12 @@
+{
+  "_note": "この PC だけの置き場所。anim.config.json という名前で写して、変えたい行だけ残す（ない行は既定値）。git には anim.config.json を入れない。環境変数が同じ名前であればそちらが勝つ。確かめ方: python tools\\paths.py",
+  "BLENDER_EXE": "<あなたのフォルダ>\\blender-5.3.0-windows-x64\\blender.exe",
+  "ANIM_DEFAULT_TARGET": "<あなたのフォルダ>\\characters\\<キャラ>.blend",
+  "HF_HOME": "<あなたのフォルダ>\\hf-home",
+  "MINGW_BIN": "<あなたのフォルダ>\\mingw64\\bin",
+  "AUDIO_STUDIO_DIR": "<あなたのフォルダ>\\audio-studio-mcp",
+  "NOTES_DIR": "<Google ドライブなどで同期している「動画の付箋」フォルダ>",
+  "UV_CACHE_DIR": "<あなたのフォルダ>\\uv-cache",
+  "MINGIT_CMD": "<あなたのフォルダ>\\mingit\\cmd",
+  "PYTHON310": "C:\\Users\\<ユーザー名>\\AppData\\Local\\Programs\\Python\\Python310\\python.exe"
+}

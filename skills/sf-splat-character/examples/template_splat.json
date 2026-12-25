@@ -1,0 +1,44 @@
+{
+ "_note": "雛形。数値は身長 約1 m の人型で通した値の例なので、キャラごとに ply の点を見て直す。座標は特記がなければスプラットの座標（ply のまま、単位 m、正面 -Y、キャラの左 +X、Z 上）。パスは work からの相対か絶対。",
+ "work": "<作業フォルダ>",
+ "src_blend": "<Mini_rig の土台 .blend>",
+ "src_char": null,
+ "ply": "src\\master.ply",
+ "rig_skeleton": "src\\rig_skeleton.json",
+ "out_dir": "target",
+ "rig": "Mini_rig",
+ "splat_name": "splat_character",
+ "scale": 42.0,
+ "z_offset": 3.0,
+ "keep": [],
+ "bones": {
+  "hips": [[-0.004, 0.0, 0.37], [-0.004, 0.02, 0.31]],
+  "spine": [[-0.004, 0.0, 0.40], [-0.004, 0.0, 0.50]],
+  "chest": [[-0.004, 0.0, 0.50], [-0.004, 0.0, 0.62]],
+  "neck": [[-0.004, 0.0, 0.62], [-0.004, 0.0, 0.665]],
+  "head": [[-0.004, 0.0, 0.665], [-0.004, 0.0, 0.92]],
+  "thigh.L": [[0.05, 0.03, 0.30], [0.055, 0.04, 0.19]],
+  "shin.L": [[0.055, 0.04, 0.19], [0.06, 0.045, 0.085]],
+  "foot.L": [[0.06, 0.045, 0.085], [0.065, -0.07, 0.015]],
+  "hair.B": [[-0.004, 0.10, 0.80], [-0.004, 0.11, 0.70]],
+  "hair.L": [[0.11, 0.03, 0.80], [0.12, 0.04, 0.68]],
+  "skirt": [[-0.004, 0.0, 0.44], [-0.004, 0.0, 0.35]],
+  "skirt.L": [[0.05, 0.0, 0.40], [0.10, 0.02, 0.24]]
+ },
+ "arms_from_skeleton": {"upper_arm": "upper_arm", "forearm": "forearm", "hand": "hand"},
+ "mirror_x_shift": 0.0,
+ "mouth": {
+  "center": [-0.004, -0.072, 0.72],
+  "inner_half_w": 0.028, "inner_y_max": -0.048, "inner_z": [-0.016, 0.018],
+  "inner_red_minus_green": 0.13, "inner_lum_max": 0.8,
+  "lip_sigma_x": 0.024, "lip_sigma_z": 0.018, "lip_y_max": -0.045
+ },
+ "proxy": {"voxel": 0.0045, "radius": 0.0105, "min_island": 300, "faces": 40000},
+ "eyes": {"L": [0, 0], "R": [0, 0], "radius": 0.026, "hair_clear_radius": 0.05},
+ "character": {
+  "name": "<キャラの名前>",
+  "no_outline": ["splat_proxy"],
+  "outline_ratio": 0.004,
+  "face": {"hw": 4.6, "hh": 5.4, "margin": 0.5}
+ }
+}

@@ -1,0 +1,22 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  cpu:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Compile every Python file
+        run: python -m compileall -q tools showcase skills check_env.py install_skills.py
+      - name: Skills are in sync
+        run: |
+          python install_skills.py --sync-repo
+          git diff --exit-code -- .claude .agents .agent
+      - name: Scenery plan test (no Blender)
+        run: python tests/test_scenery_plan.py

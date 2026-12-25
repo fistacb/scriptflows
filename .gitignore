@@ -1,0 +1,53 @@
+# --- 実行の出力・キャッシュ（作り直せる／HF に同期済み） ---
+/runs/
+/test/
+/retarget/
+/logs/
+/llm_work/
+/backup/
+/db/
+/motions/
+/emb_cache/
+/tmr_db/
+*.log
+
+# --- 環境・入手済みインストーラ ---
+/kimodo-venv/
+*.zip
+__pycache__/
+*.pyc
+
+# --- 古い版（git の履歴が代わり） ---
+*.bak
+*.blend1
+target_nogn.blend
+*.bak_*
+/tools/_old/
+
+# --- 大きいメディア ---
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.npz
+*.npy
+*.pt
+*.safetensors
+*.ply
+*.spz
+
+# --- 再配布禁止の第三者素材（出典.md と手順だけ残す） ---
+/sounds/se/
+/sounds/bgm/
+/sounds/bgm_gen/
+/sounds/voice_test/
+
+# --- PC ごとの設定（見本の anim.config.example.json だけ入れる） ---
+/anim.config.json
+
+# --- 入力（runs から写したもの。大きいメディアの除外より優先して入れる） ---
+!/inputs/**
+
+# --- HyperFrames の依存（npm install で入る） ---
+/hf/node_modules/
+/showcase/samples/

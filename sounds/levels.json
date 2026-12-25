@@ -1,0 +1,152 @@
+{
+ "bgm/玻璃の洞窟.mp3": {
+  "lufs": -18.3,
+  "peak": -1.34,
+  "sec": 232.5,
+  "size": 5605719
+ },
+ "bgm/洞窟の奥で光り輝くもの_M313.mp3": {
+  "lufs": -15.87,
+  "peak": -0.58,
+  "sec": 128.105,
+  "size": 2053768
+ },
+ "bgm/謎の洞窟.mp3": {
+  "lufs": -7.68,
+  "peak": -0.08,
+  "sec": 193.59,
+  "size": 4646172
+ },
+ "bgm/Shine_in_the_Next_Phase.mp3": {
+  "lufs": -12.03,
+  "peak": -1.22,
+  "sec": 238.627,
+  "size": 9547345
+ },
+ "se/walk-soil1.mp3": {
+  "lufs": -28.25,
+  "peak": -7.04,
+  "sec": 20.995,
+  "size": 505728
+ },
+ "se/walk-gravel1.mp3": {
+  "lufs": -37.25,
+  "peak": -7.54,
+  "sec": 10.057,
+  "size": 243251
+ },
+ "se/dash-soil1.mp3": {
+  "lufs": -20.47,
+  "peak": -6.08,
+  "sec": 8.1,
+  "size": 198528
+ },
+ "se/jump1.mp3": {
+  "lufs": -17.17,
+  "peak": -4.07,
+  "sec": 1.104,
+  "size": 28211
+ },
+ "se/landing1.mp3": {
+  "lufs": null,
+  "peak": -6.05,
+  "sec": 0.337,
+  "size": 9403
+ },
+ "se/fire1.mp3": {
+  "lufs": -21.97,
+  "peak": -6.83,
+  "sec": 60.093,
+  "size": 1445760
+ },
+ "se/cave1.mp3": {
+  "lufs": -38.3,
+  "peak": -11.2,
+  "sec": 72.191,
+  "size": 1734528
+ },
+ "se/stone-break1.mp3": {
+  "lufs": -27.46,
+  "peak": -6.59,
+  "sec": 0.668,
+  "size": 17553
+ },
+ "se/rock-crack1.mp3": {
+  "lufs": -19.5,
+  "peak": -6.51,
+  "sec": 2.613,
+  "size": 65408
+ },
+ "se/magic-electron4.mp3": {
+  "lufs": -17.1,
+  "peak": -4.57,
+  "sec": 2.997,
+  "size": 73152
+ },
+ "se/magic-cure4.mp3": {
+  "lufs": -17.47,
+  "peak": -6.48,
+  "sec": 1.634,
+  "size": 40750
+ },
+ "se/shine4.mp3": {
+  "lufs": -18.88,
+  "peak": -8.29,
+  "sec": 7.152,
+  "size": 173034
+ },
+ "se/kira2.mp3": {
+  "lufs": -16.37,
+  "peak": -6.39,
+  "sec": 1.985,
+  "size": 49527
+ },
+ "se/ghost1.mp3": {
+  "lufs": -21.71,
+  "peak": -7.91,
+  "sec": 1.915,
+  "size": 47232
+ },
+ "se/sceneswitch2.mp3": {
+  "lufs": -18.34,
+  "peak": -5.92,
+  "sec": 1.896,
+  "size": 47019
+ },
+ "se/title1.mp3": {
+  "lufs": -18.99,
+  "peak": -8.78,
+  "sec": 1.732,
+  "size": 43257
+ },
+ "bgm_gen/81d22ed7b66910d8.wav": {
+  "lufs": -15.34,
+  "peak": -0.79,
+  "sec": 62.0,
+  "size": 16405244
+ },
+ "bgm_gen/22cd81d8e12615ec.wav": {
+  "lufs": -14.42,
+  "peak": -0.82,
+  "sec": 33.0,
+  "size": 8731844
+ },
+ "bgm_gen/245c342651120bab.wav": {
+  "lufs": -13.71,
+  "peak": -0.92,
+  "sec": 33.0,
+  "size": 8731844
+ },
+ "bgm_gen/f5b7f90506957b9a.wav": {
+  "lufs": -13.82,
+  "peak": -0.87,
+  "sec": 33.0,
+  "size": 8731844
+ },
+ "bgm_gen/ad9130de6745dea0.wav": {
+  "lufs": -13.17,
+  "peak": -2.46,
+  "sec": 16.0,
+  "size": 4233644
+ }
+}

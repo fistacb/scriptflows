@@ -1,0 +1,914 @@
+{
+ "title": "scriptflows紹介",
+ "character": {
+  "item_hand": "none",
+  "notes": "ガウススプラット版（master.ply）、部品ごとの固い付け方。splat_character は Mini_rig の子で、GN（splat_bind）が点ごとの骨（属性 bone_id）の動きをそのまま当てる（曲がらない）。骨の動きは splat_rigid の空のオブジェクトから読む。splat_proxy は影だけ。寸法は rig の単位",
+  "gesture_hand": "right"
+ },
+ "scenes": [
+  {
+   "id": "s1",
+   "summary": "海底で潜水服の子が泳いでくる。タイトルが出て、立ち止まって右手を振る",
+   "stage": {
+    "set": "seabed",
+    "props": []
+   },
+   "scenery": {
+    "light": "keep",
+    "grade": "sea",
+    "air": "water",
+    "change": []
+   },
+   "edit": [
+    {
+     "kind": "fade_in",
+     "at": {
+      "beat": "s1b1",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 1
+    }
+   ],
+   "effects": [
+    {
+     "kind": "bubbles",
+     "at": {
+      "beat": "s1b1",
+      "sentence": 0,
+      "at": "start"
+     }
+    }
+   ],
+   "text": [
+    {
+     "kind": "title",
+     "text": "台本を書くと3D動画になるスキル",
+     "at": {
+      "beat": "s1b1",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 4,
+     "font": "mochiy",
+     "pos": "top"
+    },
+    {
+     "kind": "place",
+     "text": "台本：右手を振る",
+     "at": {
+      "beat": "s1b3",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 4,
+     "font": "zenmaru"
+    },
+    {
+     "kind": "caption",
+     "text": "左上のが台本です",
+     "at": {
+      "beat": "s1b3",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 4,
+     "font": "zenmaru"
+    }
+   ],
+   "sound": {
+    "bgm": "shine",
+    "volume": "soft",
+    "se": []
+   },
+   "speech": [],
+   "beats": [
+    {
+     "id": "s1b1",
+     "source": "潜水服の子が、泳いでくる。まわりに泡が上がる。画面の中央にタイトル",
+     "intent": "潜水服の子が海底を泳いでこちらへ来る。まわりに泡が上がり、タイトルが出る。",
+     "must_read_as": [
+      "体を前に倒して泳いでいる",
+      "まわりに泡が見える"
+     ],
+     "emotion": "happy",
+     "gaze": "forward",
+     "state": "normal",
+     "grip": "one_hand",
+     "move": "swim",
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person stands still.",
+       "sec": 4
+      }
+     ],
+     "checks": []
+    },
+    {
+     "id": "s1b2",
+     "source": "立ち止まって",
+     "intent": "泳ぎをやめて、その場に立ち止まる。",
+     "must_read_as": [
+      "その場に立って動いていない"
+     ],
+     "emotion": "calm",
+     "gaze": "camera",
+     "state": "normal",
+     "grip": "one_hand",
+     "move": "none",
+     "shot": "follow",
+     "angle": "front_right",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person stands still.",
+       "sec": 2
+      }
+     ],
+     "checks": [
+      {
+       "kind": "still"
+      }
+     ]
+    },
+    {
+     "id": "s1b3",
+     "source": "右手を振る",
+     "intent": "カメラに向かって右手を振る。",
+     "must_read_as": [
+      "右手が肩より上に上がっている",
+      "右手を左右に振っている"
+     ],
+     "emotion": "happy",
+     "gaze": "camera",
+     "state": "normal",
+     "grip": "one_hand",
+     "move": "none",
+     "shot": "follow",
+     "angle": "front_right",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person waves with the right hand.",
+       "sec": 4
+      }
+     ],
+     "checks": [
+      {
+       "kind": "hand_up_right"
+      },
+      {
+       "kind": "wave_right"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "summary": "引きで歩き、腰から上でうなずき、その場でくるっと回る",
+   "stage": {
+    "set": "seabed",
+    "props": []
+   },
+   "scenery": {
+    "light": "keep",
+    "grade": "sea",
+    "air": "water",
+    "change": []
+   },
+   "edit": [],
+   "effects": [],
+   "text": [
+    {
+     "kind": "place",
+     "text": "台本：歩く",
+     "at": {
+      "beat": "s2b1",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 4,
+     "font": "zenmaru"
+    },
+    {
+     "kind": "caption",
+     "text": "書いてあるとおりに動きます",
+     "at": {
+      "beat": "s2b1",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 4,
+     "font": "zenmaru"
+    },
+    {
+     "kind": "place",
+     "text": "台本：うなずく",
+     "at": {
+      "beat": "s2b2",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 4,
+     "font": "zenmaru"
+    },
+    {
+     "kind": "place",
+     "text": "台本：その場でくるっと回る",
+     "at": {
+      "beat": "s2b3",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 3,
+     "font": "zenmaru"
+    }
+   ],
+   "sound": {
+    "bgm": "shine",
+    "volume": "soft",
+    "se": []
+   },
+   "speech": [],
+   "beats": [
+    {
+     "id": "s2b1",
+     "source": "引きで、潜水服の子が歩く",
+     "intent": "引きの画で、全身が見えるように前へ歩く。",
+     "must_read_as": [
+      "全身が小さめに映っている",
+      "足を交互に出して歩いている"
+     ],
+     "emotion": "neutral",
+     "gaze": "forward",
+     "state": "normal",
+     "grip": "one_hand",
+     "move": "none",
+     "shot": "wide",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person walks forward.",
+       "sec": 4
+      }
+     ],
+     "checks": [
+      {
+       "kind": "travel"
+      }
+     ]
+    },
+    {
+     "id": "s2b2",
+     "source": "腰から上で、うなずく",
+     "intent": "腰から上が見える画で、軽く2回うなずく。お辞儀ではない。",
+     "must_read_as": [
+      "腰から上が映っている",
+      "頭だけが縦に動き、胴は立ったまま"
+     ],
+     "emotion": "happy",
+     "gaze": "camera",
+     "state": "normal",
+     "grip": "one_hand",
+     "move": "none",
+     "shot": "medium",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person nods their head up and down twice.",
+       "sec": 4,
+       "nod_boost": true
+      }
+     ],
+     "checks": [
+      {
+       "kind": "nod"
+      },
+      {
+       "kind": "upright"
+      }
+     ]
+    },
+    {
+     "id": "s2b3",
+     "source": "全身で、その場でくるっと回る",
+     "intent": "全身が映る画で、その場でくるっと一回転する。",
+     "must_read_as": [
+      "全身が映っている",
+      "その場で向きが変わっている"
+     ],
+     "emotion": "happy",
+     "gaze": "forward",
+     "state": "normal",
+     "grip": "one_hand",
+     "move": "none",
+     "shot": "wide",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person spins around once in place.",
+       "sec": 3
+      }
+     ],
+     "checks": [
+      {
+       "kind": "still"
+      },
+      {
+       "kind": "tmr",
+       "text": "A person spins around once in place.",
+       "vs": [
+        "A person walks forward."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "summary": "パン、あおり、寄っていくカメラでの見せ方",
+   "stage": {
+    "set": "seabed",
+    "props": []
+   },
+   "scenery": {
+    "light": "keep",
+    "grade": "sea",
+    "air": "water",
+    "change": []
+   },
+   "edit": [],
+   "effects": [],
+   "text": [
+    {
+     "kind": "place",
+     "text": "台本：パンで、歩く",
+     "at": {
+      "beat": "s3b1",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 4,
+     "font": "zenmaru"
+    },
+    {
+     "kind": "caption",
+     "text": "カメラも台本で決まります",
+     "at": {
+      "beat": "s3b1",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 4,
+     "font": "zenmaru"
+    },
+    {
+     "kind": "place",
+     "text": "台本：あおりで、立ち止まる",
+     "at": {
+      "beat": "s3b2",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 3,
+     "font": "zenmaru"
+    },
+    {
+     "kind": "place",
+     "text": "台本：寄っていくカメラ",
+     "at": {
+      "beat": "s3b3",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 4,
+     "font": "zenmaru"
+    },
+    {
+     "kind": "caption",
+     "text": "近い近い",
+     "at": {
+      "beat": "s3b3",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 4,
+     "font": "zenmaru"
+    }
+   ],
+   "sound": {
+    "bgm": "shine",
+    "volume": "soft",
+    "se": []
+   },
+   "speech": [],
+   "beats": [
+    {
+     "id": "s3b1",
+     "source": "パンで、潜水服の子が歩く",
+     "intent": "カメラがパンして歩く姿を追う。",
+     "must_read_as": [
+      "前へ歩いている",
+      "カメラが横に振られている"
+     ],
+     "emotion": "neutral",
+     "gaze": "forward",
+     "state": "normal",
+     "grip": "one_hand",
+     "move": "none",
+     "shot": "pan",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person walks forward.",
+       "sec": 4
+      }
+     ],
+     "checks": [
+      {
+       "kind": "travel"
+      }
+     ]
+    },
+    {
+     "id": "s3b2",
+     "source": "あおりで、立ち止まる",
+     "intent": "低い位置から見上げる画で、立ち止まる。",
+     "must_read_as": [
+      "下から見上げる画になっている",
+      "その場に立って動いていない"
+     ],
+     "emotion": "calm",
+     "gaze": "forward",
+     "state": "normal",
+     "grip": "one_hand",
+     "move": "none",
+     "shot": "pan",
+     "angle": "front",
+     "height": "low",
+     "sentences": [
+      {
+       "text": "A person stands still.",
+       "sec": 3
+      }
+     ],
+     "checks": [
+      {
+       "kind": "still"
+      }
+     ]
+    },
+    {
+     "id": "s3b3",
+     "source": "寄っていくカメラで、立っている",
+     "intent": "立ったまま、カメラが近づいてくる。",
+     "must_read_as": [
+      "立ったまま動かない",
+      "だんだん大きく映る"
+     ],
+     "emotion": "surprised",
+     "gaze": "camera",
+     "state": "normal",
+     "grip": "one_hand",
+     "move": "none",
+     "shot": "dolly_in",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person stands still.",
+       "sec": 4
+      }
+     ],
+     "checks": [
+      {
+       "kind": "still"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "summary": "昼から3秒かけて夜になる",
+   "stage": {
+    "set": "seabed",
+    "props": []
+   },
+   "scenery": {
+    "light": "day",
+    "grade": "sea",
+    "air": "water",
+    "change": [
+     {
+      "at": {
+       "beat": "s4b1",
+       "sentence": 0,
+       "at": "start"
+      },
+      "sec": 3,
+      "light": "night"
+     }
+    ]
+   },
+   "edit": [],
+   "effects": [],
+   "text": [
+    {
+     "kind": "place",
+     "text": "台本：3秒かけて夜になる",
+     "at": {
+      "beat": "s4b1",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 4,
+     "font": "zenmaru"
+    },
+    {
+     "kind": "caption",
+     "text": "もう夜",
+     "at": {
+      "beat": "s4b1",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 4,
+     "font": "zenmaru"
+    }
+   ],
+   "sound": {
+    "bgm": "shine",
+    "volume": "soft",
+    "se": []
+   },
+   "speech": [],
+   "beats": [
+    {
+     "id": "s4b1",
+     "source": "潜水服の子が立っている。立っているあいだに、3秒かけて夜になる",
+     "intent": "立っているあいだに、昼から夜へ3秒で暗くなる。",
+     "must_read_as": [
+      "立ったまま動かない",
+      "明るさが昼から夜へ変わる"
+     ],
+     "emotion": "surprised",
+     "gaze": "up",
+     "state": "normal",
+     "grip": "one_hand",
+     "move": "none",
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person stands still.",
+       "sec": 4
+      }
+     ],
+     "checks": [
+      {
+       "kind": "still"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "summary": "歩いてきて宝箱の前で止まり、うなずくと開いて光の粒、両手を広げると泡",
+   "stage": {
+    "set": "seabed",
+    "props": [
+     {
+      "kind": "chest",
+      "at": {
+       "beat": "s5b1",
+       "sentence": 1,
+       "at": "start"
+      },
+      "where": "front",
+      "use": {
+       "beat": "s5b2",
+       "sentence": 0,
+       "at": "start"
+      }
+     }
+    ]
+   },
+   "scenery": {
+    "light": "night",
+    "grade": "sea",
+    "air": "water",
+    "change": []
+   },
+   "edit": [],
+   "effects": [
+    {
+     "kind": "sparkle",
+     "at": {
+      "beat": "s5b2",
+      "sentence": 0,
+      "at": "start"
+     }
+    },
+    {
+     "kind": "bubbles",
+     "at": {
+      "beat": "s5b3",
+      "sentence": 0,
+      "at": "start"
+     },
+     "size": "large"
+    }
+   ],
+   "text": [
+    {
+     "kind": "place",
+     "text": "台本：正面に宝箱がある",
+     "at": {
+      "beat": "s5b1",
+      "sentence": 1,
+      "at": "start"
+     },
+     "sec": 2,
+     "font": "zenmaru"
+    },
+    {
+     "kind": "place",
+     "text": "台本：宝箱が開き、光の粒が舞う",
+     "at": {
+      "beat": "s5b2",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 4,
+     "font": "zenmaru"
+    },
+    {
+     "kind": "caption",
+     "text": "開いた！",
+     "at": {
+      "beat": "s5b2",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 4,
+     "font": "zenmaru"
+    },
+    {
+     "kind": "place",
+     "text": "台本：泡がたくさん上がる",
+     "at": {
+      "beat": "s5b3",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 3,
+     "font": "zenmaru"
+    },
+    {
+     "kind": "caption",
+     "text": "出しすぎ",
+     "at": {
+      "beat": "s5b3",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 3,
+     "font": "zenmaru"
+    }
+   ],
+   "sound": {
+    "bgm": "shine",
+    "volume": "soft",
+    "se": []
+   },
+   "speech": [],
+   "beats": [
+    {
+     "id": "s5b1",
+     "source": "歩いてきて立ち止まる。正面に宝箱がある",
+     "intent": "歩いてきて宝箱の前で立ち止まる。",
+     "must_read_as": [
+      "歩いてから止まる",
+      "正面に宝箱がある"
+     ],
+     "emotion": "curious",
+     "gaze": "target",
+     "gaze_target": "宝箱",
+     "state": "normal",
+     "grip": "one_hand",
+     "move": "none",
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person walks forward.",
+       "sec": 3
+      },
+      {
+       "text": "A person stands still.",
+       "sec": 2
+      }
+     ],
+     "checks": [
+      {
+       "kind": "travel",
+       "on": 0
+      },
+      {
+       "kind": "still",
+       "on": 1
+      }
+     ]
+    },
+    {
+     "id": "s5b2",
+     "source": "うなずく。うなずきはじめに宝箱が開き、光の粒が舞う",
+     "intent": "宝箱を見てうなずく。うなずきはじめに宝箱が開き光の粒が舞う。",
+     "must_read_as": [
+      "頭が縦に動き、胴は立ったまま",
+      "宝箱が開いて光の粒が見える"
+     ],
+     "emotion": "happy",
+     "gaze": "target",
+     "gaze_target": "宝箱",
+     "state": "normal",
+     "grip": "one_hand",
+     "move": "none",
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person nods their head up and down twice.",
+       "sec": 4,
+       "nod_boost": true
+      }
+     ],
+     "checks": [
+      {
+       "kind": "nod"
+      },
+      {
+       "kind": "upright"
+      }
+     ]
+    },
+    {
+     "id": "s5b3",
+     "source": "両手を広げる。泡がたくさん上がる",
+     "intent": "両手を左右に大きく広げる。まわりに泡がたくさん上がる。",
+     "must_read_as": [
+      "両腕が左右に広がっている",
+      "泡がたくさん見える"
+     ],
+     "emotion": "excited",
+     "gaze": "camera",
+     "state": "normal",
+     "grip": "one_hand",
+     "move": "none",
+     "shot": "follow",
+     "angle": "front",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person spreads both arms out to the sides.",
+       "sec": 3,
+       "new_sentence": true
+      }
+     ],
+     "checks": [
+      {
+       "kind": "tmr",
+       "text": "A person spreads both arms wide.",
+       "vs": [
+        "A person stands still."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "summary": "昼、泳いで離れていく後ろ姿。タイトルが出て暗転",
+   "stage": {
+    "set": "seabed",
+    "props": []
+   },
+   "scenery": {
+    "light": "day",
+    "grade": "sea",
+    "air": "water",
+    "change": []
+   },
+   "edit": [
+    {
+     "kind": "fade_out",
+     "at": {
+      "beat": "s6b2",
+      "sentence": 0,
+      "at": "end"
+     },
+     "sec": 1
+    }
+   ],
+   "effects": [],
+   "text": [
+    {
+     "kind": "place",
+     "text": "台本：泳いで離れていく",
+     "at": {
+      "beat": "s6b1",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 5,
+     "font": "zenmaru"
+    },
+    {
+     "kind": "title",
+     "text": "scriptflows",
+     "at": {
+      "beat": "s6b2",
+      "sentence": 0,
+      "at": "start"
+     },
+     "sec": 3,
+     "font": "mochiy"
+    }
+   ],
+   "sound": {
+    "bgm": "shine",
+    "volume": "soft",
+    "se": []
+   },
+   "speech": [],
+   "beats": [
+    {
+     "id": "s6b1",
+     "source": "潜水服の子が、泳いで離れていく。後ろから撮る",
+     "intent": "後ろから撮る。潜水服の子が泳いで遠ざかる。",
+     "must_read_as": [
+      "背中が見える",
+      "体を倒して泳ぎ、遠ざかっている"
+     ],
+     "emotion": "happy",
+     "gaze": "forward",
+     "state": "normal",
+     "grip": "one_hand",
+     "move": "swim",
+     "shot": "follow",
+     "angle": "back",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person stands still.",
+       "sec": 5
+      }
+     ],
+     "checks": []
+    },
+    {
+     "id": "s6b2",
+     "source": "そのあと画面の中央にタイトル。そのまま暗転",
+     "intent": "泳ぎ終えて止まる。タイトルが出て、そのまま暗転する。",
+     "must_read_as": [
+      "背中を向けて立っている"
+     ],
+     "emotion": "calm",
+     "gaze": "forward",
+     "state": "normal",
+     "grip": "one_hand",
+     "move": "none",
+     "shot": "follow",
+     "angle": "back",
+     "height": "eye",
+     "sentences": [
+      {
+       "text": "A person stands still.",
+       "sec": 3
+      }
+     ],
+     "checks": [
+      {
+       "kind": "still"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

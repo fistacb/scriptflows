@@ -1,0 +1,76 @@
+{
+ "title": "台本から3D演技",
+ "subtitle": "作品紹介 2026",
+ "credit": "",
+ "card_sec": 7,
+ "bgm": {
+  "file": "sounds\\bgm\\Shine_in_the_Next_Phase.mp3",
+  "from": 0,
+  "volume": 0.35,
+  "duck": 0.25
+ },
+ "works": [
+  {
+   "title": "走って、跳んで、踊る",
+   "text": "文章で書いた動きを、たいまつ探検家が演じる。",
+   "tags": [
+    "Kimodo",
+    "リターゲット",
+    "Blender"
+   ],
+   "media": "retarget\\torch_run_leap_dance_v5_0001-0300.mp4",
+   "from": 0,
+   "sec": 7,
+   "audio": false
+  },
+  {
+   "title": "情景を変える",
+   "text": "照明・色味・霧を、台本のことばで切り替える。",
+   "tags": [
+    "照明",
+    "色味",
+    "霧",
+    "演出の層"
+   ],
+   "media": "showcase\\samples\\scenery_still.jpg",
+   "sec": 6
+  },
+  {
+   "title": "いちごのお茶会",
+   "text": "しゃべる声に合わせて、口と歌詞の文字が動く。",
+   "tags": [
+    "VOICEVOX",
+    "口パク",
+    "歌詞の文字"
+   ],
+   "media": "runs\\機能紹介6_いちご\\ochakai_moji.mp4",
+   "from": 0,
+   "sec": 8,
+   "audio": true
+  },
+  {
+   "title": "アニメ調にする",
+   "text": "同じ3Dを、トゥーンの影と輪郭線で描く。",
+   "tags": [
+    "トゥーン",
+    "輪郭線"
+   ],
+   "media": "showcase\\samples\\toon.gif",
+   "sec": 6
+  }
+ ],
+ "gallery": {
+  "title": "見本のコマ",
+  "sec": 5,
+  "images": [
+   "docs\\演出の層\\見本\\見本_light.png",
+   "docs\\演出の層\\見本\\見本_grade.png",
+   "docs\\演出の層\\見本\\見本_air.png",
+   "docs\\演出の層\\見本\\見本_edit.png"
+  ]
+ },
+ "ending": {
+  "text": "ありがとうございました",
+  "sec": 3
+ }
+}

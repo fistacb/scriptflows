@@ -1,0 +1,14 @@
+# Common action prompts for pre-encoding (one prompt per line; '#' = comment).
+# Sentences are split on '.' exactly like kimodo_gen, so write them as you will use them.
+A person walks forward.
+A person stands still.
+A person waves with the right hand.
+A person raises the left hand high above the head and waves it widely from side to side.
+# A person nods.  (weak: head turns only ~3.6 deg; use the line below)
+A person nods their head up and down twice.
+A person shakes their head.
+A person turns around.
+A person sits down.
+A person stands up.
+A person points forward with the right hand.
+A person bows.
